@@ -1,9 +1,7 @@
 # CaféControl - Automatización con Selenium y Python
 
-## Requisitos
-- Python 3.10 o superior.
-- Google Chrome actualizado.
-- Conexión a Internet la primera vez para instalar dependencias.
+--------------------------Enlace al video de youtube: https://youtu.be/OSvLobyf2zM ----------------------------------
+
 
 ## 1. Instalar dependencias
 Abre una terminal en esta carpeta y ejecuta:
@@ -28,7 +26,6 @@ pip install -r requirements.txt
 ```
 
 
-
 ## 2. Iniciar la aplicación
 Desde la carpeta principal del proyecto, abre otra terminal y ejecuta:
 
@@ -51,7 +48,6 @@ pytest --html=reporte_cafecontrol.html --self-contained-html
 
 pytest -v --html=reporte_cafecontrol.html --self-contained-html
 ```
-
 
 
 ## 4. Evidencias
